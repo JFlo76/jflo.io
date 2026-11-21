@@ -17,7 +17,7 @@ export default function HillmanDentistry() {
                     <Image
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/hillman-dentistry/hillman-homepage@2x.webp'
-                        sizes="100vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         alt='Hillman Dentistry website homepage'
                         width={1200}
                         height={800}
@@ -26,7 +26,7 @@ export default function HillmanDentistry() {
                     <Image
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/hillman-dentistry/hillman-about@2x.webp'
-                        sizes="100vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         alt='Hillman Dentistry website about page'
                         width={1200}
                         height={800}
