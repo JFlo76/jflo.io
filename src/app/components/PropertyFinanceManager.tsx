@@ -169,6 +169,45 @@ export default function PropertyFinanceManager() {
                         </p>
                     </article>
                 </section>
+
+                <section className='flex flex-col w-full mb-8 lg:mb-16'>
+                    <h2 className={sectionTitle}>Companion App: Move-In / Move-Out Checklist</h2>
+                    <p className={paragraph}>
+                        The desktop app handles the money, but tenant turnover happens on site. Move-in and move-out
+                        inspections were done on paper, which made it hard to prove the condition of a room months later.
+                        So I built a phone-friendly condition checklist to go with it.
+                    </p>
+                    <p className={paragraph}>
+                        My first version was built in AppSheet, but it was clunky to use while walking through a house, so I
+                        rebuilt it as a Google Apps Script web app. The landlord walks room by room through about 150 items,
+                        taps Good, Fair, Poor, or N/A, dictates notes with the phone&apos;s keyboard mic, and takes photos.
+                        A &ldquo;mark the rest Good&rdquo; button speeds through rooms with no issues. Move-out inspections
+                        show each item&apos;s move-in rating right next to it, which makes comparing the two simple.
+                    </p>
+                    <p className={paragraph}>
+                        Tenants get their own private link, with no sign-in or app to install. They can review the checklist
+                        and photos, sign, and report damage with their own photos until the link expires. When everyone has
+                        signed, one tap creates a PDF report. All of the data, photos, and reports stay in the owner&apos;s own
+                        Google Drive.
+                    </p>
+                </section>
+
+                <section className='flex flex-col w-full mb-8 lg:mb-16'>
+                    <h2 className={sectionTitle}>Next Steps</h2>
+                    <p className={paragraph}>
+                        Paid property management apps charge a monthly subscription for features like these. Here are the
+                        ones I&apos;m considering building next, while keeping the same privacy-first approach:
+                    </p>
+                    <ul className={`list-disc ps-6 ${paragraph}`}>
+                        <li className='mb-2'><b>Automatic bank sync</b>: pull in transactions as they post, instead of downloading and importing statements each month.</li>
+                        <li className='mb-2'><b>Receipt scanning</b>: snap a photo of a receipt and read the vendor, date, and amount from it, then match it to the transaction.</li>
+                        <li className='mb-2'><b>Online rent collection</b>: let tenants pay rent online, with automatic reminders and late fees.</li>
+                        <li className='mb-2'><b>Tenant portal</b>: one place for tenants to submit maintenance requests with photos, see their lease, and view payment history, building on the checklist app&apos;s tenant links.</li>
+                        <li className='mb-2'><b>Lease e-signing</b>: create leases from a template and sign them online.</li>
+                        <li className='mb-2'><b>Accountant sharing</b>: a read-only view or export package for a tax preparer at year end.</li>
+                        <li className='mb-2'><b>Mobile app</b>: check budgets, log expenses, and capture receipts away from the desk.</li>
+                    </ul>
+                </section>
             </div>
         </div>
     )
