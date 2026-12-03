@@ -190,6 +190,24 @@ export default function PropertyFinanceManager() {
                         signed, one tap creates a PDF report. All of the data, photos, and reports stay in the owner&apos;s own
                         Google Drive.
                     </p>
+                    <div className='grid grid-cols-2 lg:grid-cols-4 gap-4 mt-4'>
+                        {[
+                            ['checklist-overview', 'Inspection overview with progress through each room'],
+                            ['checklist-room', 'Room checklist with condition buttons, notes, photos, and move-in ratings'],
+                            ['checklist-signatures', 'Landlord and tenant signatures with the acknowledgment text'],
+                            ['checklist-tenant', 'Tenant view for reviewing the checklist and reporting damage'],
+                        ].map(([name, alt]) => (
+                            <Image
+                                key={name}
+                                className='rounded-lg w-full h-auto'
+                                src={`/images/property-finance/${name}@2x.webp`}
+                                alt={alt}
+                                sizes='(max-width: 1024px) 50vw, 25vw'
+                                width={780}
+                                height={1688}
+                            />
+                        ))}
+                    </div>
                 </section>
 
                 <section className='flex flex-col w-full mb-8 lg:mb-16'>
