@@ -140,8 +140,8 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
                         x: useTransform(workScroll, [0.72, 0.90], [900, 60]),
                     }}>
                     <Image
-                        src='/images/property-finance/pfm-featured.webp'
-                        alt='Property and finance manager dashboard'
+                        src='/images/property-finance/pfm-expenses@2x.webp'
+                        alt='Expense list with AI-assigned categories for personal and rental transactions'
                         className="transition-transform duration-1000 group-hover:scale-105 group-hover:grayscale aspect-video object-cover lg:w-[60vw] h-full"
                         sizes="(max-width: 768px) 100vw, 60vw"
                         width={1480}

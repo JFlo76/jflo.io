@@ -41,16 +41,28 @@ export default function PropertyFinanceManager() {
                         height={540}
                     />
                     <article>
-                        <h2 className={sectionTitle}>Overview</h2>
+                        <h2 className={sectionTitle}>Why I Built It</h2>
                         <p className={paragraph}>
-                            A desktop app for managing personal finances alongside a rental property. Personal and rental expenses
-                            used to live in the same bank statements and spreadsheets, which made budgeting hard and tax season harder.
+                            I built this app for a family member who owns a rental property. Their personal and rental money ran
+                            through the same bank accounts, and every month meant a stack of statements, a spreadsheet, and a lot
+                            of guessing about which charges belonged to the house. Tax season was worse.
                         </p>
                         <p className={paragraph}>
-                            The app imports bank statements, sorts every transaction into personal or rental categories, flags
-                            what&apos;s tax deductible, and turns it into budgets, profit &amp; loss, and a monthly owner report.
+                            Off-the-shelf tools were either built for big property managers or wanted full access to their bank
+                            accounts. I wanted something simple that kept their financial data on their own computer, so I
+                            designed and built it myself.
                         </p>
                     </article>
+                </section>
+
+                <section className='flex flex-col w-full mb-8 lg:mb-16'>
+                    <h2 className={sectionTitle}>What It Does</h2>
+                    <p className={paragraph}>
+                        It&apos;s a desktop app. You drop in a bank statement, and it sorts every transaction into personal or
+                        rental categories, flags what&apos;s tax deductible, and turns it all into budgets, a profit &amp; loss
+                        statement, and a monthly owner report. I started with the problems that were costing the most time and
+                        added features one at a time as real needs came up, from budgets to maintenance reminders.
+                    </p>
                 </section>
 
                 <section className={sectionReverse}>
@@ -65,13 +77,16 @@ export default function PropertyFinanceManager() {
                     <article>
                         <h2 className={sectionTitle}>AI Categorization, Privacy First</h2>
                         <p className={paragraph}>
-                            Drop in a PDF or CSV statement and each transaction is categorized by the Claude API. Before anything
-                            leaves the computer, descriptions are sanitized: names, account numbers, and other personal details are
-                            stripped, so only a merchant description and an amount are sent.
+                            Sorting hundreds of transactions by hand was the biggest chore, so that&apos;s where I started. I used
+                            the Claude API to categorize each transaction from a PDF or CSV statement. Because this is someone&apos;s
+                            real financial data, I treated privacy as a design requirement from day one. Before anything leaves the
+                            computer, I strip out names, account numbers, and other personal details, so only a merchant
+                            description and an amount are sent.
                         </p>
                         <p className={paragraph}>
-                            Correcting a category offers to create a vendor rule, so that merchant is categorized locally from then on
-                            and never sent to the API again.
+                            I also wanted the app to learn. When you correct a category, it offers to save a vendor rule, and from
+                            then on that merchant is categorized locally and never sent to the API again. The more it&apos;s used,
+                            the less it needs the AI at all.
                         </p>
                     </article>
                 </section>
@@ -79,8 +94,10 @@ export default function PropertyFinanceManager() {
                 <section className='flex flex-col w-full mb-8 lg:mb-16'>
                     <h2 className={sectionTitle}>Profit &amp; Loss</h2>
                     <p className={paragraph}>
-                        Income, expenses, and net for personal, rental, or combined finances, with rental net operating income,
-                        budget vs. actual, a monthly breakdown, and a year-end projection.
+                        Once the transactions were sorted, the next question was always &ldquo;is the rental actually making
+                        money?&rdquo; I built a profit &amp; loss view that answers that for personal, rental, or combined
+                        finances. For the rental, I followed the structure of the IRS Schedule E categories, so net operating
+                        income, budget vs. actual, and the monthly breakdown line up with what&apos;s needed at tax time.
                     </p>
                     <Image
                         className={fullImage}
@@ -95,8 +112,10 @@ export default function PropertyFinanceManager() {
                 <section className='flex flex-col w-full mb-8 lg:mb-16'>
                     <h2 className={sectionTitle}>Monthly Owner Report</h2>
                     <p className={paragraph}>
-                        A one-click owner statement for the rental property covering rent collection, income vs. budget, trends,
-                        maintenance, and transactions, saved as a PDF.
+                        Property managers send owners a statement every month, so I designed one. With one click, the app
+                        produces a report covering rent collection, income vs. budget, trends, maintenance, and every
+                        transaction, and saves it as a PDF. I put a plain-language summary at the top, like &ldquo;rent received
+                        in full on the 2nd,&rdquo; so the important news is readable at a glance before any of the tables.
                     </p>
                     <Image
                         className={fullImage}
@@ -120,8 +139,9 @@ export default function PropertyFinanceManager() {
                     <article>
                         <h2 className={sectionTitle}>Budgets</h2>
                         <p className={paragraph}>
-                            Monthly, quarterly, or yearly budgets per category, or an income target, with progress tracked as
-                            new statements come in.
+                            I added budgets so spending could be checked during the month, not just looked back on. Each
+                            category can have a monthly, quarterly, or yearly budget, or an income target like rent, and its
+                            progress bar updates as new statements come in.
                         </p>
                     </article>
                 </section>
@@ -138,12 +158,14 @@ export default function PropertyFinanceManager() {
                     <article>
                         <h2 className={sectionTitle}>Maintenance &amp; Documents</h2>
                         <p className={paragraph}>
-                            Preventative maintenance schedules, one-off tasks, and a contractor directory, optionally mirrored to
-                            Google Calendar. Receipts, leases, and insurance papers attach to the expense, property, or task they
-                            belong to.
+                            Owning a rental isn&apos;t only about money. Furnace service and gutter cleaning are easy to forget
+                            until they become expensive, so I added preventative maintenance schedules, one-off tasks, and a
+                            contractor directory, which can also sync to Google Calendar. Receipts, leases, and insurance papers
+                            attach to the expense, property, or task they belong to, so nothing gets lost in a drawer.
                         </p>
                         <p className={paragraph}>
-                            All data is stored locally in SQLite on the user&apos;s computer.
+                            Everything is stored locally in a SQLite database on their computer. Only the minimum needed for
+                            each feature ever leaves the machine.
                         </p>
                     </article>
                 </section>
