@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { motion, MotionValue, useTransform } from 'motion/react';
 import { robotoCondensed } from '../fonts';
+import { projectHref } from '../projectSlugs';
 import { useEffect, useState } from 'react';
 
 interface FeaturedProjectsProps {
@@ -35,7 +36,7 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
                     <p>UX Developer</p>
                 </div>
 
-                <motion.a href="" onClick={(event) => handleModalOpen('Indeed', event)}
+                <motion.a href={projectHref('Indeed')} onClick={(event) => handleModalOpen('Indeed', event)}
                     className={`rounded-lg overflow-hidden block relative group mb-4`}
                     style={{
                         x: useTransform(workScroll, [0, 0.30], [900, 60]),
@@ -55,7 +56,7 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
             </div>
             {/* Hitachi Studio */}
             <div className='flex flex-col-reverse lg:flex-row items-start lg:items-center justify-start mb-20'>
-                <motion.a href="" onClick={(event) => handleModalOpen('HitachiStudio', event)}
+                <motion.a href={projectHref('HitachiStudio')} onClick={(event) => handleModalOpen('HitachiStudio', event)}
                     className={`rounded-lg overflow-hidden block relative group mb-4`}
                     style={{
                         x: useTransform(workScroll, [0.25, 0.45], [-900, -60]),
@@ -84,7 +85,7 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
                     <h3 className={`${robotoCondensed.className} uppercase leading-[8vw] lg:leading-[3vw] text-[8vw] lg:text-[3vw] text-end lg:text-start`}>Hitachi<br />Solutions Manager</h3>
                     <p>UI/UX Designer</p>
                 </div>
-                <motion.a href="" onClick={(event) => handleModalOpen('HitachiSolutionsManager', event)}
+                <motion.a href={projectHref('HitachiSolutionsManager')} onClick={(event) => handleModalOpen('HitachiSolutionsManager', event)}
                     className={`rounded-lg overflow-hidden block relative group mb-4`}
                     style={{
                         x: useTransform(workScroll, [0.45, 0.65], [900, 60]),
@@ -105,7 +106,7 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
             </div>
             {/* Property & Finance Manager */}
             <div className='flex flex-col-reverse lg:flex-row items-start lg:items-center justify-start mb-20'>
-                <motion.a href="" onClick={(event) => handleModalOpen('Property Finance Manager', event)}
+                <motion.a href={projectHref('Property Finance Manager')} onClick={(event) => handleModalOpen('Property Finance Manager', event)}
                     className={`rounded-lg overflow-hidden block relative group mb-4`}
                     style={{
                         x: useTransform(workScroll, [0.65, 0.85], [-900, -60]),

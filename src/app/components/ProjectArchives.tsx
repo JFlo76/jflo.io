@@ -1,6 +1,7 @@
 import { motion, MotionValue, useTransform } from 'motion/react';
 import Image from 'next/image';
 import { robotoCondensed } from '../fonts';
+import { projectHref } from '../projectSlugs';
 
 interface ProjectArchivesProps {
     workScroll: MotionValue<number>;
@@ -92,7 +93,7 @@ export default function ProjectArchives({ workScroll, handleModalOpen }: Project
             <div className="grid grid-cols-8 gap-4">
                 {projects.map((project) => (
                     <div key={project.id} className={`text-center aspect-video`}>
-                        <a href="" title={project.title} className='group relative block mb-2' onClick={(event) => handleModalOpen(project.title, event)}>
+                        <a href={projectHref(project.title)} title={project.title} className='group relative block mb-2' onClick={(event) => handleModalOpen(project.title, event)}>
                             <Image
                                 src={`${project.thumbSrc2x}`}
                                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 400px"
