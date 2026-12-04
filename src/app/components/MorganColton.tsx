@@ -20,7 +20,7 @@ export default function MorganColton() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/morgan/morgan-animated.gif'
                         alt='Morgan Colton website homepage animated gif'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -29,7 +29,7 @@ export default function MorganColton() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/morgan/morgan-work@2x.webp'
                         alt='Morgan Colton website projects'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -38,7 +38,7 @@ export default function MorganColton() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/morgan/morgan-work-details@2x.webp'
                         alt='Morgan Colton website projects details'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -47,7 +47,7 @@ export default function MorganColton() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/morgan/morgan-fullpage@2x.webp'
                         alt='Morgan Colton website full homepage'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />

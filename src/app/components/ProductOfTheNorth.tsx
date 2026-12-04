@@ -21,7 +21,7 @@ export default function ProductOfTheNorth() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/potn/potn-hero@2x.webp'
                         alt='Product of the North website homepage hero banner'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={1200}
                         height={800}
                     />
@@ -30,7 +30,7 @@ export default function ProductOfTheNorth() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/potn/potn-bags@2x.webp'
                         alt='Product of the North bags product page'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={1200}
                         height={800}
                     />
@@ -39,7 +39,7 @@ export default function ProductOfTheNorth() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/potn/potn-bag-details@2x.webp'
                         alt='Product of the North bag product details page'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={1200}
                         height={800}
                     />

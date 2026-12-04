@@ -20,7 +20,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-creatives-animated.gif'
                         alt='Mixpo website creatives animated gif'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -29,7 +29,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-placements-animated.gif'
                         alt='Mixpo website placements animated gif'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -38,7 +38,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-placements-modal@2x.webp'
                         alt='Mixpo website placements modal'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -47,7 +47,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-analytics-modal@2x.webp'
                         alt='Mixpo website analytics modal'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -56,7 +56,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-analytics-page@2x.webp'
                         alt='Mixpo website analytics page'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -65,7 +65,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-publisher-modal@2x.webp'
                         alt='Mixpo website publiisher modal'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -74,7 +74,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-styleguide-icons@2x.webp'
                         alt='Mixpo styleguide icons'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />
@@ -83,7 +83,7 @@ export default function Mixpo() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/mixpo/mixpo-styleguide-controls@2x.webp'
                         alt='Mixpo styleguide controls'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={800}
                         height={600}
                     />

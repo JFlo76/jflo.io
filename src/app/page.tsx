@@ -1,6 +1,6 @@
 'use client'
 // @refresh reset
-import { useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useScroll, useTransform } from 'motion/react';
 import { Lottie } from 'lottie-react';
 import MouseScrollAnimation from './assets/MouseScrollAnimation.json';
@@ -24,8 +24,9 @@ import RitucciFriedmanOrtho from './components/RitucciFriedmanOrtho';
 import HillmanDentistry from './components/HillmanDentistry';
 import AboutSection from './components/AboutSection';
 import FeaturedProjects from './components/FeaturedProjects';
-import VibePrototype from './components/VibePrototype';
+import PropertyFinanceManager from './components/PropertyFinanceManager';
 import LinkButton from './components/LinkButton';
+import { projectHref, projectKeyFromSlug } from './projectSlugs';
 
 export default function Home() {
   const mainRef = useRef<HTMLElement>(null);
@@ -58,10 +59,47 @@ export default function Home() {
   });
 
   const [isModalOpen, setModalOpen] = useState<string | null>(null);
+  // True when the open project was pushed onto history from this page,
+  // so closing can step back instead of adding another entry.
+  const openedInPage = useRef(false);
+
+  // Keep the open project in sync with the URL (?project=slug), so a project
+  // can be linked to directly and the Back button closes it.
+  useEffect(() => {
+    const syncFromUrl = () => {
+      const slug = new URLSearchParams(window.location.search).get('project');
+      const key = projectKeyFromSlug(slug);
+      if (slug && !key) {
+        // Unknown slug: drop it so the visitor lands on the main page.
+        window.history.replaceState(null, '', window.location.pathname);
+      }
+      if (!key) openedInPage.current = false;
+      setModalOpen(key);
+    };
+    syncFromUrl();
+    window.addEventListener('popstate', syncFromUrl);
+    return () => window.removeEventListener('popstate', syncFromUrl);
+  }, []);
+
   const handleModalOpen = (item: string, event: React.MouseEvent<HTMLElement>) => {
+    // Let modified clicks (new tab, etc.) follow the real link.
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.button === 1) return;
     event.preventDefault();
+    window.history.pushState(null, '', projectHref(item));
+    openedInPage.current = true;
     setModalOpen(item);
   };
+
+  const handleModalClose = useCallback(() => {
+    if (openedInPage.current) {
+      // popstate will clear the modal.
+      window.history.back();
+    } else {
+      // Arrived via a direct link: replace the URL with the main page.
+      window.history.replaceState(null, '', window.location.pathname);
+      setModalOpen(null);
+    }
+  }, []);
 
   const bannerItems = ['User Testing', 'Wireframes', 'Prototypes', 'Hi-Rez Comps', 'Web Animation', 'Greensock', 'Framer Motion', 'Design Systems', 'Software Development', 'Creative Development', 'Shopify Development', 'Wordpress Development', 'React JS', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'SCSS', 'SASS', 'Tailwind', 'Bootstrap', 'Material UI', 'Git', 'GitHub', 'GitLab', 'Storybook', 'Chromatic', 'Figma', 'Sketch', 'WCAG Accessibility']
 
@@ -196,7 +234,7 @@ export default function Home() {
       {/* Start Modals */}
       <AnimatePresence>
         {isModalOpen && (
-          <Modal isVisible={!!isModalOpen} onClose={() => setModalOpen(null)}>
+          <Modal isVisible={!!isModalOpen} onClose={handleModalClose}>
             {isModalOpen === 'Indeed' && <Indeed />}
             {isModalOpen === 'HitachiStudio' && <HitachiStudio />}
             {isModalOpen === 'HitachiSolutionsManager' && <HitachiSolutionsManager />}
@@ -208,7 +246,7 @@ export default function Home() {
             {isModalOpen === 'Rich Family Ortho' && <RichFamilyOrtho />}
             {isModalOpen === 'Ritucci Friedman Ortho' && <RitucciFriedmanOrtho />}
             {isModalOpen === 'Hillman Dentistry' && <HillmanDentistry />}
-            {isModalOpen === 'Vibe Prototype' && <VibePrototype />}
+            {isModalOpen === 'Property Finance Manager' && <PropertyFinanceManager />}
             {/* Add more project components as needed */}
           </Modal>
         )}

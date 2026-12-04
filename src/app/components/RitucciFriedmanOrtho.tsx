@@ -20,7 +20,7 @@ export default function RitucciFriedmanOrtho() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/ritucci-friedman-ortho/ritucci-friedman-home@2x.webp'
                         alt='Ritucci-Friedman Ortho website homepage'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={1200}
                         height={800}
                     />
@@ -29,7 +29,7 @@ export default function RitucciFriedmanOrtho() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/ritucci-friedman-ortho/ritucci-friedman-sub-nav@2x.webp'
                         alt='Ritucci-Friedman Ortho website homepage sub nav'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={1200}
                         height={800}
                     />
@@ -38,7 +38,7 @@ export default function RitucciFriedmanOrtho() {
                         className='mb-8 rounded-lg w-full object-contain aspect-auto'
                         src='/images/ritucci-friedman-ortho/ritucci-friedman-sub-page@2x.webp'
                         alt='Ritucci-Friedman Ortho website sub page'
-                        sizes="(max-width: 768px) 100vw, 50vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                         width={1200}
                         height={800}
                     />

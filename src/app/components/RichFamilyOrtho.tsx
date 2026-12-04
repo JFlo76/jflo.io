@@ -22,7 +22,7 @@ export default function RichFamilyOrtho() {
                         alt='Rich Family Ortho website homepage'
                         width={1920}
                         height={1080}
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                     />
                     <h3 className={`${robotoCondensed.className} text-4xl font-bold mb-2 uppercase`}>Contact page</h3>
                     <Image
@@ -31,7 +31,7 @@ export default function RichFamilyOrtho() {
                         alt='Rich Family Ortho website contact page'
                         width={1920}
                         height={1080}
-                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                        sizes="(max-width: 1536px) 100vw, 1376px"
                     />
                 </section>
             </div>
