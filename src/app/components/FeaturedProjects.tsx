@@ -31,10 +31,14 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
             >Featured projects</motion.h2>
             {/* Indeed */}
             <div className='flex flex-col lg:flex-row items-end lg:items-center justify-end mb-20'>
-                <div className='flex flex-col items-end me-4 lg:me-8'>
+                <motion.div className='flex flex-col items-end me-4 lg:me-8'
+                    style={{
+                        opacity: useTransform(workScroll, [0.15, 0.30], [0, 1]),
+                        x: useTransform(workScroll, [0.15, 0.30], [60, 0]),
+                    }}>
                     <h3 className={`${robotoCondensed.className} uppercase leading-[6vw] lg:leading-[3vw] text-[8vw] lg:text-[3vw]`}>Indeed</h3>
                     <p>UX Developer</p>
-                </div>
+                </motion.div>
 
                 <motion.a href={projectHref('Indeed')} onClick={(event) => handleModalOpen('Indeed', event)}
                     className={`rounded-lg overflow-hidden block relative group mb-4`}
@@ -73,17 +77,25 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
                         <h3 className={`${robotoCondensed.className} text-white text-4xl uppercase text-[--primary-blue-200]`}>View case study</h3>
                     </div>
                 </motion.a>
-                <div className='flex flex-col items-start ms-4 lg:ms-8'>
+                <motion.div className='flex flex-col items-start ms-4 lg:ms-8'
+                    style={{
+                        opacity: useTransform(workScroll, [0.35, 0.45], [0, 1]),
+                        x: useTransform(workScroll, [0.35, 0.45], [-60, 0]),
+                    }}>
                     <h3 className={`${robotoCondensed.className} uppercase leading-[8vw] lg:leading-[3vw] text-[8vw] lg:text-[3vw]`}>Property &amp;<br />Finance Manager</h3>
                     <p>Designer &amp; Developer</p>
-                </div>
+                </motion.div>
             </div>
             {/* Hitachi Studio */}
             <div className='flex flex-col lg:flex-row items-end lg:items-center justify-end mb-20'>
-                <div className='flex flex-col items-end me-4 lg:me-8'>
+                <motion.div className='flex flex-col items-end me-4 lg:me-8'
+                    style={{
+                        opacity: useTransform(workScroll, [0.55, 0.65], [0, 1]),
+                        x: useTransform(workScroll, [0.55, 0.65], [60, 0]),
+                    }}>
                     <h3 className={`${robotoCondensed.className} uppercase leading-[6vw] lg:leading-[3vw] text-[8vw] lg:text-[3vw]`}>Hitachi Studio</h3>
                     <p>UI/UX Designer</p>
-                </div>
+                </motion.div>
                 <motion.a href={projectHref('HitachiStudio')} onClick={(event) => handleModalOpen('HitachiStudio', event)}
                     className={`rounded-lg overflow-hidden block relative group mb-4`}
                     style={{
@@ -121,10 +133,14 @@ const FeaturedProjects = ({ workScroll, handleModalOpen }: FeaturedProjectsProps
                         <h3 className={`${robotoCondensed.className} text-white text-4xl uppercase text-[--primary-blue-200]`}>View case study</h3>
                     </div>
                 </motion.a>
-                <div className='flex flex-col items-start ms-4 lg:ms-8'>
+                <motion.div className='flex flex-col items-start ms-4 lg:ms-8'
+                    style={{
+                        opacity: useTransform(workScroll, [0.75, 0.85], [0, 1]),
+                        x: useTransform(workScroll, [0.75, 0.85], [-60, 0]),
+                    }}>
                     <h3 className={`${robotoCondensed.className} uppercase leading-[8vw] lg:leading-[3vw] text-[8vw] lg:text-[3vw]`}>Hitachi<br />Solutions Manager</h3>
                     <p>UI/UX Designer</p>
-                </div>
+                </motion.div>
             </div>
 
         </div>
