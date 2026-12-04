@@ -217,13 +217,12 @@ export default function PropertyFinanceManager() {
                         ones I&apos;m considering building next, while keeping the same privacy-first approach:
                     </p>
                     <ul className={`list-disc ps-6 ${paragraph}`}>
-                        <li className='mb-2'><b>Automatic bank sync</b>: pull in transactions as they post, instead of downloading and importing statements each month.</li>
+                        <li className='mb-2'><b>Statement reconciliation</b>: compare each imported statement&apos;s beginning and ending balances with the transactions saved from it, and flag any mismatch, so a missed or doubled transaction can&apos;t slip through.</li>
                         <li className='mb-2'><b>Receipt scanning</b>: snap a photo of a receipt and read the vendor, date, and amount from it, then match it to the transaction.</li>
-                        <li className='mb-2'><b>Online rent collection</b>: let tenants pay rent online, with automatic reminders and late fees.</li>
-                        <li className='mb-2'><b>Tenant portal</b>: one place for tenants to submit maintenance requests with photos, see their lease, and view payment history, building on the checklist app&apos;s tenant links.</li>
-                        <li className='mb-2'><b>Lease e-signing</b>: create leases from a template and sign them online.</li>
-                        <li className='mb-2'><b>Accountant sharing</b>: a read-only view or export package for a tax preparer at year end.</li>
-                        <li className='mb-2'><b>Mobile app</b>: check budgets, log expenses, and capture receipts away from the desk.</li>
+                        <li className='mb-2'><b>Security deposit returns</b>: track itemized deductions, the amount and date returned, and a countdown to the state&apos;s legal deadline for returning it.</li>
+                        <li className='mb-2'><b>Appliance and system tracking</b>: model, install date, warranty end, and repair history for each appliance, with a hint when repairs start to cost more than replacing it.</li>
+                        <li className='mb-2'><b>Repair status tracking</b>: follow each repair from requested to scheduled, done, and paid, with the cost and turnaround time for each contractor.</li>
+                        <li className='mb-2'><b>Lease-triggered checklists</b>: reusable task lists that appear at set points, like 90 days before a lease ends or at move-out, covering steps such as the renewal decision, notice, make-ready, listing, inspection, and rekeying.</li>
                     </ul>
                 </section>
             </div>
